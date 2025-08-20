@@ -1,6 +1,10 @@
 import FeaturedCourses from "@/components/FeaturedCourses";
 import HeroSection from "@/components/HeroSection";
-import Image from "next/image";
+import WhyChooseUs from "@/components/WhyChooseUs"
+import MusicSchoolTestimonialCards from "@/components/TestimonialCards"
+import UpcomingWebinar from "@/components/UpcomingWebinar"
+import Instructors from "@/components/Instructors";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -9,6 +13,12 @@ export default function Home() {
     
     <HeroSection/>
     <FeaturedCourses/>
+    <WhyChooseUs/>
+    <MusicSchoolTestimonialCards/>
+    <UpcomingWebinar/>
+    <Instructors/>
+    <Footer/>
+
     </main>
   );
 }
