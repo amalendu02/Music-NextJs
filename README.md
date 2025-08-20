@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Music Academy – Next.js Project
 
-## Getting Started
+## Problem Statement  
+Finding high-quality, structured music learning resources online can be challenging. Learners often struggle with scattered content, lack of personalized learning paths, and poor UI/UX in existing platforms.  
+The goal of this project is to create a modern, responsive Music Academy platform that helps students explore courses, read testimonials, and engage with an intuitive and interactive interface.  
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Tech Stack  
+- **Frontend Framework:** Next.js 15 (App Router, Server Components)  
+- **Language:** TypeScript  
+- **Styling:** Tailwind CSS  
+- **UI Components:** shadcn/ui, custom animations  
+- **Animations:** Framer Motion & custom Tailwind keyframes (Spotlight, Card Hover Effects, Infinite Moving Cards)  
+- **Other Tools:** Git & GitHub for version control  
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Logic & Flow  
+1. **Hero Section** – A spotlight animation with a CTA button leading to courses.  
+2. **Featured Courses** – Cards highlighting different music programs.  
+3. **Why Choose Us** – Section describing the platform’s unique value proposition.  
+4. **Testimonials** – Animated infinite moving cards showcasing student success stories.  
+5. **Interactive UI Components** – Hover effects, spotlight animations, and moving cards to keep the interface engaging.  
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The app structure uses reusable components (`HeroSection`, `FeaturedCourses`, `WhyChooseUs`, `Testimonials`, `UI Components`) to ensure modularity and scalability.  
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## Challenging Aspects  
+- Handling file naming & imports in Next.js (case sensitivity issues like `WhyChooseUs` vs `whyChooseUs`).  
+- Debugging animation logic (`items.map is not a function` error in InfiniteMovingCards).  
+- Setting up spotlight animation with Tailwind custom keyframes.  
+- Managing fast refresh & reload issues while running the dev server with Turbopack.  
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Future Improvements  
+- Add authentication & user dashboard for students.  
+- Integrate payment gateway (Stripe) for course enrollment.  
+- Implement backend APIs (Node.js + MongoDB/PostgreSQL) for real course data.  
+- Add admin panel to manage courses and track student progress.  
+- Enhance SEO & performance with Next.js optimizations.  
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## What I Learned  
+- Deepened understanding of Next.js App Router and modular component structure.  
+- How to create and debug custom animations with Tailwind + Framer Motion.  
+- Importance of consistent file naming and imports in large projects.  
+- Hands-on experience with UI/UX design patterns like card hover effects, spotlight, and infinite scroll.  
+- Improved my Git & GitHub workflow (branching, pushing, renaming files).  
